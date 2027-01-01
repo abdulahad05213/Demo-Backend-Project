@@ -2,12 +2,16 @@
   "name": "newbackendproject",
   "version": "1.0.0",
   "description": "",
+  "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "start": "run"
+    "dev": "nodemon src/index.js"
+   
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "devDependencies": {
+    "nodemon": "^3.1.15"
+  }
 }
